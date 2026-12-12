@@ -308,8 +308,7 @@ fun WeekStrip(
         repeat(7) { i ->
             val day = weekStart + i * CalendarViewModel.DAY_MS
             val cal = remember(day) { Calendar.getInstance().apply { timeInMillis = day } }
-            val label = cal.getDisplayName(Calendar.DAY_OF_WEEK, Calendar.SHORT, Locale.getDefault())
-                ?.take(2).orEmpty()
+            val label = WeekdayLabels.short(cal.get(Calendar.DAY_OF_WEEK))
             val selected = day == selectedDayStart
             val isToday = day == todayStart
             Column(
