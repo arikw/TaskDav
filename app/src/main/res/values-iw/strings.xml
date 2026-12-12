@@ -161,6 +161,11 @@
     <string name="export_action">ייצוא ושיתוף</string>
 
     <!-- Appearance -->
+    <string name="appearance_theme_mode">מצב תצוגה</string>
+    <string name="appearance_theme_mode_hint">בהיר או כהה, בלי קשר להגדרה של הטלפון.</string>
+    <string name="theme_mode_system">ברירת המחדל של הטלפון</string>
+    <string name="theme_mode_light">בהיר</string>
+    <string name="theme_mode_dark">כהה</string>
     <string name="appearance_brand_hint">בחירת צבע מותג. האפליקציה בונה ממנו גוונים בהירים וכהים.</string>
     <string name="appearance_brand_color">צבע מותג</string>
     <string name="appearance_light_tones">גוונים בהירים</string>

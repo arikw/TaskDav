@@ -12,3 +12,6 @@ captures/
 kotlin-engine-store/
 .kotlin/
 screenshot*.png
+
+# Local build cache (build-env/build.sh)
+.gradle-home/
