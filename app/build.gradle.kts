@@ -10,7 +10,8 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "app.taskdav"
+        // Our fork: its own package name, so it installs next to the F-Droid TaskDav.
+        applicationId = "io.github.arikw.taskdav"
         // The phone-calendar account type follows the applicationId, so a build
         // with another applicationId can be installed next to this one.
         resValue("string", "account_type", applicationId!!)
