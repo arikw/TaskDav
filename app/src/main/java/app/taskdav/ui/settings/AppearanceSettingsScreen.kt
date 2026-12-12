@@ -34,6 +34,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
@@ -52,6 +53,8 @@ import app.taskdav.data.CalendarViewMode
 import app.taskdav.data.DateOrderPreference
 import app.taskdav.data.FontPreference
 import app.taskdav.data.LanguagePreference
+import app.taskdav.data.ThemeModeHelper
+import app.taskdav.data.ThemeModePreference
 import app.taskdav.ui.onboarding.LanguageChipRow
 import app.taskdav.ui.theme.schemesFromSeed
 import kotlinx.coroutines.launch
@@ -77,6 +80,7 @@ fun AppearanceSettingsScreen(
         initialValue = AppearanceStore.DEFAULT_CALENDAR_VIEW,
     )
     val scope = rememberCoroutineScope()
+    var themeMode by remember { mutableStateOf(ThemeModeHelper.current(app)) }
 
     var red by remember { mutableFloatStateOf(((seedArgb shr 16) and 0xFF).toFloat()) }
     var green by remember { mutableFloatStateOf(((seedArgb shr 8) and 0xFF).toFloat()) }
@@ -126,6 +130,59 @@ fun AppearanceSettingsScreen(
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            item {
+                Text(
+                    stringResource(R.string.appearance_theme_mode),
+                    style = MaterialTheme.typography.titleMedium,
+                )
+                Text(
+                    stringResource(R.string.appearance_theme_mode_hint),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f),
+                    modifier = Modifier.padding(bottom = 4.dp),
+                )
+            }
+            items(ThemeModePreference.entries.toList(), key = { "theme-mode-${it.id}" }) { option ->
+                val selected = option == themeMode
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(12.dp))
+                        .border(
+                            width = if (selected) 2.dp else 1.dp,
+                            color = if (selected) {
+                                MaterialTheme.colorScheme.primary
+                            } else {
+                                MaterialTheme.colorScheme.outline.copy(alpha = 0.4f)
+                            },
+                            shape = RoundedCornerShape(12.dp),
+                        )
+                        .clickable {
+                            if (option != themeMode) {
+                                themeMode = option
+                                ThemeModeHelper.set(app, option)
+                            }
+                        }
+                        .padding(12.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                ) {
+                    Text(
+                        themeModeLabel(option),
+                        style = MaterialTheme.typography.titleMedium,
+                        modifier = Modifier.weight(1f),
+                    )
+                    if (selected) {
+                        Icon(
+                            Icons.Default.Check,
+                            contentDescription = stringResource(R.string.selected),
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(22.dp),
+                        )
+                    }
+                }
+            }
+
             item {
                 Text(
                     stringResource(R.string.language_title),
@@ -389,6 +446,13 @@ fun AppearanceSettingsScreen(
             }
         }
     }
+}
+
+@Composable
+private fun themeModeLabel(option: ThemeModePreference): String = when (option) {
+    ThemeModePreference.SYSTEM -> stringResource(R.string.theme_mode_system)
+    ThemeModePreference.LIGHT -> stringResource(R.string.theme_mode_light)
+    ThemeModePreference.DARK -> stringResource(R.string.theme_mode_dark)
 }
 
 @Composable

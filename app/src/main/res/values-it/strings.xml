@@ -159,6 +159,11 @@
     <string name="export_action">Esporta e condividi</string>
 
     <!-- Appearance -->
+    <string name="appearance_theme_mode">Modalità di visualizzazione</string>
+    <string name="appearance_theme_mode_hint">Chiaro o scuro, indipendentemente dall\'impostazione del telefono.</string>
+    <string name="theme_mode_system">Predefinito del telefono</string>
+    <string name="theme_mode_light">Chiaro</string>
+    <string name="theme_mode_dark">Scuro</string>
     <string name="appearance_brand_hint">Scegli un colore del marchio. L\'app genera tonalità più chiare e più scure da esso.</string>
     <string name="appearance_brand_color">Colore del marchio</string>
     <string name="appearance_light_tones">Tonalità chiare</string>

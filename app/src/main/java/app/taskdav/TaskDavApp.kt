@@ -18,6 +18,7 @@ import app.taskdav.data.LocaleHelper
 import app.taskdav.data.OnboardingStore
 import app.taskdav.data.SyncBackend
 import app.taskdav.data.TaskDavDatabase
+import app.taskdav.data.ThemeModeHelper
 import app.taskdav.domain.TaskRepository
 import app.taskdav.sync.CalDavSyncWorker
 import app.taskdav.sync.PhoneCalendarImportWorker
@@ -144,6 +145,7 @@ class TaskDavApp : Application() {
     override fun onCreate() {
         super.onCreate()
         LocaleHelper.applyStored(this)
+        ThemeModeHelper.applyStored(this)
         database = TaskDavDatabase.get(this)
         accountStore = AccountStore(this)
         appearanceStore = AppearanceStore(this)
