@@ -159,6 +159,11 @@
     <string name="export_action">Export &amp; share</string>
 
     <!-- Appearance -->
+    <string name="appearance_theme_mode">Display mode</string>
+    <string name="appearance_theme_mode_hint">Light or dark, independent of your phone setting.</string>
+    <string name="theme_mode_system">Phone default</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
     <string name="appearance_brand_hint">Pick a brand color. The app builds lighter and darker tones from it.</string>
     <string name="appearance_brand_color">Brand color</string>
     <string name="appearance_light_tones">Light tones</string>
