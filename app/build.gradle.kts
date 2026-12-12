@@ -11,6 +11,9 @@ android {
 
     defaultConfig {
         applicationId = "app.taskdav"
+        // The phone-calendar account type follows the applicationId, so a build
+        // with another applicationId can be installed next to this one.
+        resValue("string", "account_type", applicationId!!)
         minSdk = 26
         targetSdk = 35
         versionCode = 2

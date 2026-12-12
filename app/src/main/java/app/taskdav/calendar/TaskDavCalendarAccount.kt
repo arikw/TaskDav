@@ -6,6 +6,7 @@ import android.content.ContentResolver
 import android.content.Context
 import android.provider.CalendarContract
 import android.util.Log
+import app.taskdav.BuildConfig
 
 /**
  * Registers a device account so Calendar apps list TaskDav next to DAVx⁵ / Google,
@@ -13,7 +14,7 @@ import android.util.Log
  */
 object TaskDavCalendarAccount {
     const val ACCOUNT_NAME = "TaskDav"
-    const val ACCOUNT_TYPE = "app.taskdav"
+    const val ACCOUNT_TYPE = BuildConfig.APPLICATION_ID
 
     private const val TAG = "TaskDavCalAccount"
 
