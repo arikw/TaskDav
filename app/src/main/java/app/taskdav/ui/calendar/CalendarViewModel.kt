@@ -597,7 +597,7 @@ class CalendarViewModel(
         fun startOfWeek(millis: Long): Long {
             val cal = Calendar.getInstance()
             cal.timeInMillis = startOfDay(millis)
-            val offset = (cal.get(Calendar.DAY_OF_WEEK) - Calendar.MONDAY + 7) % 7
+            val offset = (cal.get(Calendar.DAY_OF_WEEK) - WeekStart.firstDayOfWeek() + 7) % 7
             cal.add(Calendar.DAY_OF_MONTH, -offset)
             return cal.timeInMillis
         }
@@ -615,7 +615,7 @@ class CalendarViewModel(
                 set(Calendar.MILLISECOND, 0)
             }
             val firstDow = cal.get(Calendar.DAY_OF_WEEK)
-            val offset = (firstDow - Calendar.MONDAY + 7) % 7
+            val offset = (firstDow - WeekStart.firstDayOfWeek() + 7) % 7
             cal.add(Calendar.DAY_OF_MONTH, -offset)
             val rangeStart = cal.timeInMillis
             val rangeEnd = rangeStart + 42 * DAY_MS
@@ -678,9 +678,9 @@ class CalendarViewModel(
             }
             val month = cal.get(Calendar.MONTH)
             val year = cal.get(Calendar.YEAR)
-            // Align grid to week start (Monday = Calendar.MONDAY)
+            // Align grid to the first day of the week (phone region settings)
             val firstDow = cal.get(Calendar.DAY_OF_WEEK)
-            val offset = (firstDow - Calendar.MONDAY + 7) % 7
+            val offset = (firstDow - WeekStart.firstDayOfWeek() + 7) % 7
             cal.add(Calendar.DAY_OF_MONTH, -offset)
 
             val colorByCollection = collections.associate { it.id to (it.colorArgb ?: DEFAULT_CALENDAR_COLOR) }

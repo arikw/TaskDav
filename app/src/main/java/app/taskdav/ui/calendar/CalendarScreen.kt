@@ -623,11 +623,9 @@ private fun MonthGrid(
     val weekdays = remember {
         val labels = ArrayList<String>(7)
         val cal = Calendar.getInstance()
-        cal.set(Calendar.DAY_OF_WEEK, Calendar.MONDAY)
+        cal.set(Calendar.DAY_OF_WEEK, WeekStart.firstDayOfWeek())
         repeat(7) {
-            labels += cal.getDisplayName(Calendar.DAY_OF_WEEK, Calendar.SHORT, Locale.getDefault())
-                ?.take(2)
-                .orEmpty()
+            labels += WeekdayLabels.short(cal.get(Calendar.DAY_OF_WEEK))
             cal.add(Calendar.DAY_OF_MONTH, 1)
         }
         labels
