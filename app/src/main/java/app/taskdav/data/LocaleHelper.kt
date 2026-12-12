@@ -13,6 +13,7 @@ enum class LanguagePreference(val id: String, val tag: String) {
     ENGLISH("en", "en"),
     SPANISH("es", "es"),
     ITALIAN("it", "it"),
+    HEBREW("he", "he"),
     ;
 
     companion object {

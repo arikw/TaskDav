@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hebrew. Folder is values-iw (the legacy code) for compatibility with older Android versions. -->
+<resources>
+    <string name="app_name">TaskDav</string>
+    <string name="back">חזרה</string>
+    <string name="continue_action">המשך</string>
+    <string name="skip">דילוג</string>
+    <string name="get_started">בואו נתחיל</string>
+    <string name="next">הבא</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="action_ok">אישור</string>
+    <string name="action_save">שמירה</string>
+    <string name="action_delete">מחיקה</string>
+    <string name="action_close">סגירה</string>
+    <string name="action_edit">עריכה</string>
+    <string name="action_share">שיתוף</string>
+    <string name="action_sync">סנכרון</string>
+    <string name="action_all">הכול</string>
+    <string name="loading">טוען…</string>
+    <string name="working">עובד…</string>
+    <string name="saving">שומר…</string>
+    <string name="offline">לא מחובר</string>
+    <string name="selected">נבחר</string>
+    <string name="untitled">ללא כותרת</string>
+    <string name="collection_fallback">אוסף</string>
+    <string name="today">היום</string>
+    <string name="yesterday">אתמול</string>
+    <string name="tomorrow">מחר</string>
+    <string name="all_day">כל היום</string>
+    <string name="no_time">ללא שעה</string>
+
+    <!-- Tabs -->
+    <string name="tab_home">בית</string>
+    <string name="tab_calendar">יומן</string>
+    <string name="tab_tasks">משימות</string>
+    <string name="tab_notes">פתקים</string>
+    <string name="tab_more">עוד</string>
+
+    <!-- Settings hub -->
+    <string name="settings_title">הגדרות</string>
+    <string name="settings_syncing">סנכרון</string>
+    <string name="settings_syncing_sub">מקומי או CalDAV</string>
+    <string name="settings_appearance">מראה</string>
+    <string name="settings_appearance_sub">ערכת נושא, תאריכים ושפה</string>
+    <string name="settings_export">ייצוא</string>
+    <string name="settings_export_sub">שיתוף כקובץ ICS</string>
+    <string name="settings_privacy">פרטיות</string>
+    <string name="settings_privacy_sub">נתונים ורישיון</string>
+    <string name="settings_credits">קרדיטים</string>
+    <string name="settings_credits_sub">קוד פתוח</string>
+
+    <!-- Language -->
+    <string name="language_title">שפה</string>
+    <string name="language_subtitle">בחירת שפת האפליקציה</string>
+    <string name="language_system">שפת הטלפון</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_italian">Italiano</string>
+    <string name="language_hebrew">עברית</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">ברוכים הבאים ל-TaskDav</string>
+    <string name="onboarding_welcome_body">משימות, יומן ופתקים בטלפון, או מסונכרנים לשרת CalDAV משלך. בלי שירותי Google Play.</string>
+    <string name="onboarding_welcome_pick_language">בחירת שפה</string>
+    <string name="onboarding_sync_title">מקומי או CalDAV</string>
+    <string name="onboarding_sync_body">אפשר לשמור את הנתונים במכשיר הזה בלבד, או להתחבר לאותו שרת CalDAV שבו משתמשים עם DAVx⁵. אפשר לשנות זאת אחר כך בהגדרות.</string>
+    <string name="onboarding_tasks_title">משימות וקטגוריות</string>
+    <string name="onboarding_tasks_body">תיקיות קטגוריה, תת־משימות, תאריכי יעד, תגיות וגרירה לסידור. עובד גם בלי רשת; מסתנכרן כשמוגדר CalDAV.</string>
+    <string name="onboarding_calendar_title">תצוגות יומן</string>
+    <string name="onboarding_calendar_body">תצוגת יום, שבוע וחודש לאירועים. אפשר גם להציג אותם באפליקציית היומן של הטלפון, אפילו בלי DAVx⁵ במצב מקומי.</string>
+    <string name="onboarding_notes_title">פתקים</string>
+    <string name="onboarding_notes_body">כתיבת פתקים עם תגיות. הם מסתנכרנים כ-VJOURNAL דרך CalDAV, או נשארים במכשיר במצב מקומי.</string>
+    <string name="onboarding_ready_title">הכול מוכן</string>
+    <string name="onboarding_ready_body">נפעיל אחסון במכשיר כדי שאפשר יהיה להתחיל כבר עכשיו. אפשר להוסיף CalDAV אחר כך בהגדרות ← סנכרון.</string>
+
+    <string name="caldav_error_auth">שם המשתמש או הסיסמה שגויים, או שהחשבון הזה לא מורשה בשרת.</string>
+    <string name="caldav_error_network">אין גישה לשרת. כדאי לבדוק את הכתובת ואת החיבור לרשת.</string>
+    <string name="caldav_error_generic">לא ניתן להתחבר לשרת ה-CalDAV.</string>
+    <string name="caldav_error_invalid_url">כתובת השרת לא נראית תקינה.</string>
+
+    <!-- Widgets -->
+    <string name="widget_loading">TaskDav</string>
+    <string name="widget_calendar_description">אירועי היומן של היום</string>
+    <string name="widget_agenda_description">האירועים של השבוע או החודש</string>
+    <string name="widget_lock_agenda_description">סדר יום שבועי או חודשי מצומצם (מתאים למסך הנעילה דרך LockStar)</string>
+    <string name="widget_tasks_description">משימות פתוחות עם תאריכי יעד</string>
+    <string name="widget_notes_description">פתקים אחרונים</string>
+    <string name="widget_calendar_label">TaskDav היום</string>
+    <string name="widget_agenda_label">TaskDav שבוע / חודש</string>
+    <string name="widget_lock_agenda_label">TaskDav סדר יום מצומצם</string>
+    <string name="widget_tasks_label">TaskDav משימות</string>
+    <string name="widget_notes_label">TaskDav פתקים</string>
+
+    <!-- Common dialogs / tags / share -->
+    <string name="datetime_select_time">בחירת שעה</string>
+    <string name="tags_title">תגיות</string>
+    <string name="tags_add_label">הוספת תגית</string>
+    <string name="tags_add">הוספה</string>
+    <string name="tags_cd_remove">הסרת %1$s</string>
+    <string name="tag_filter">סינון לפי תגית</string>
+    <string name="tag_filter_active">סינון תגית: %1$s</string>
+    <string name="tag_filter_all">כל התגיות</string>
+    <string name="share_task">שיתוף משימה</string>
+    <string name="share_event">שיתוף אירוע</string>
+    <string name="share_note">שיתוף פתק</string>
+    <string name="share_due_prefix">יעד: %1$s</string>
+    <string name="share_note_fallback">פתק</string>
+    <string name="linked_calendar">יומן</string>
+    <string name="linked_starts">מתחיל: %1$s</string>
+    <string name="linked_ends">מסתיים: %1$s</string>
+    <string name="linked_all_day">כל היום</string>
+    <string name="linked_cd_update">עדכון אירוע ביומן</string>
+    <string name="linked_location">מיקום</string>
+    <string name="collection_cap_tasks">משימות</string>
+    <string name="collection_cap_events">אירועים</string>
+    <string name="collection_cap_notes">פתקים</string>
+    <string name="collection_cap_journal">יומן אישי</string>
+
+    <!-- Privacy / Credits -->
+    <string name="privacy_title">פרטיות ורישיון</string>
+    <string name="privacy_body">TaskDav שומרת את פרטי החשבון שלך ואת הנתונים המסונכרנים רק במכשיר הזה.\n\nפרטי ההתחברות נשמרים בהעדפות מוצפנות בטלפון. משימות, פתקים וקישורי יומן נשמרים במסד נתונים מקומי ונשלחים רק לשרת ה-CalDAV שהגדרת. שום דבר לא נשלח למפתחי TaskDav או לרשתות פרסום.\n\nהאפליקציה לא כוללת מעקב שימוש, ערכות לדיווח קריסות, פרסומות או שירותי Google Play.\n\nנתוני היומן והמשימות נשארים בשליטתך, בשרת שלך (או אצל כל ספק CalDAV שבחרת). אפשר למחוק את האפליקציה או את הנתונים שלה בכל עת כדי להסיר את העותק המקומי.\n\nTaskDav היא תוכנה חופשית בקוד פתוח, ברישיון GNU General Public License גרסה 3 ‏(GPLv3). מותר להשתמש בה, ללמוד אותה, לשתף ולשפר אותה לפי תנאי הרישיון.\n\nספריות צד שלישי שבהן TaskDav משתמשת שומרות על הרישיונות שלהן; פרטים בקרדיטים.</string>
+    <string name="credits_title">קרדיטים</string>
+    <string name="credits_body">TaskDav\nזכויות יוצרים © התורמים ל-TaskDav\nברישיון GNU General Public License v3.0 ‏(GPLv3)\n\nתורמים:\n\n• Juan Curti (@TechPonzo) - https://github.com/TechPonzo\n\nנבנה בעזרת:\n\n• dav4jvm ‏(bitfireAT) - ספריית לקוח WebDAV / CalDAV\n• ical4j - קריאה ויצירה של iCalendar\n• AndroidX, Jetpack Compose, Room, WorkManager - תשתיות לאפליקציות Android\n• OkHttp - לקוח HTTP\n\nTaskDav נועדה לעבוד לצד DAVx⁵ ולקוחות CalDAV אחרים על אותו שרת. אלה פרויקטים נפרדים, עם רישיונות וסימנים מסחריים משלהם.\n\nתודה לקהילת ה-CalDAV החופשית.</string>
+
+    <!-- Syncing -->
+    <string name="syncing_where_live">איפה לשמור את היומנים, המשימות והפתקים?</string>
+    <string name="syncing_local_title">במכשיר הזה בלבד</string>
+    <string name="syncing_local_subtitle">נשאר מקומי, שום דבר לא עולה לרשת</string>
+    <string name="syncing_caldav_title">סנכרון CalDAV</string>
+    <string name="syncing_caldav_subtitle">סנכרון עם שרת ה-CalDAV שלך</string>
+    <string name="syncing_local_body">הכול נשאר בטלפון הזה. שום דבר לא נשלח עד שעוברים ל-CalDAV.</string>
+    <string name="syncing_use_local">שימוש באחסון מקומי</string>
+    <string name="syncing_caldav_body">התחברות לשרת ה-CalDAV שלך (למשל אותו שרת ש-DAVx⁵ משתמש בו).</string>
+    <string name="syncing_server_url">כתובת השרת</string>
+    <string name="syncing_server_url_placeholder">https://caldav.example/user/</string>
+    <string name="syncing_username">שם משתמש</string>
+    <string name="syncing_password">סיסמה</string>
+    <string name="syncing_save_discover">שמירה ואיתור אוספים</string>
+    <string name="syncing_collections">אוספים לסנכרון</string>
+    <string name="syncing_phone_calendar">יומן הטלפון</string>
+    <string name="syncing_phone_calendar_body">עובד בלי DAVx⁵. גם במצב מקומי אפשר לשתף אירועים עם אפליקציית היומן של Android.</string>
+    <string name="syncing_import_title">ייבוא ל-TaskDav</string>
+    <string name="syncing_import_body">משיכת אירועים מיומן Google ומיומנים אחרים בטלפון הזה.</string>
+    <string name="syncing_show_in_android">הצגת TaskDav ביומן של Android</string>
+    <string name="syncing_show_in_android_body">יוצר חשבון TaskDav (כמו DAVx⁵) ומפרסם בו את האירועים שלך. ב-Samsung: יומן ← ☰ ← ניהול יומנים, וכדאי לבדוק גם בהגדרות ← חשבונות.</string>
+    <string name="syncing_publish_now">פרסום האירועים עכשיו</string>
+    <string name="syncing_permission_denied">ההרשאה ליומן נדחתה.</string>
+    <string name="syncing_local_saved">נשמר במכשיר הזה בלבד.</string>
+
+    <!-- Collections / Export -->
+    <string name="collections_title">אוספים לסנכרון</string>
+    <string name="collections_done">סיום</string>
+    <string name="collections_empty">עדיין אין אוספים. צריך קודם לשמור את החשבון ולאתר אוספים.</string>
+    <string name="export_intro">ייצוא היומנים שנבחרו כקובצי ICS מהנתונים שכבר מסונכרנים במכשיר, ואז שיתוף שלהם.</string>
+    <string name="export_select_all">בחירת הכול</string>
+    <string name="export_clear">ניקוי</string>
+    <string name="export_toast_none">יש לבחור לפחות יומן אחד</string>
+    <string name="export_ready">%1$d קבצים מוכנים לשיתוף</string>
+    <string name="export_failed">הייצוא נכשל</string>
+    <string name="export_busy">מייצא…</string>
+    <string name="export_action">ייצוא ושיתוף</string>
+
+    <!-- Appearance -->
+    <string name="appearance_brand_hint">בחירת צבע מותג. האפליקציה בונה ממנו גוונים בהירים וכהים.</string>
+    <string name="appearance_brand_color">צבע מותג</string>
+    <string name="appearance_light_tones">גוונים בהירים</string>
+    <string name="appearance_dark_tones">גוונים כהים</string>
+    <string name="appearance_channel_r">R</string>
+    <string name="appearance_channel_g">G</string>
+    <string name="appearance_channel_b">B</string>
+    <string name="appearance_font">גופן</string>
+    <string name="appearance_font_hint">גופני TaskDav, או גופן המערכת של הטלפון (כולל גופן מותאם שהוגדר בהגדרות Android).</string>
+    <string name="appearance_date_format">תבנית תאריך</string>
+    <string name="appearance_date_format_hint">כברירת מחדל התאריכים מוצגים כיום/חודש/שנה (28/09/2026). אפשר לשנות כאן לחודש/יום.</string>
+    <string name="appearance_calendar_view">תצוגת יומן ברירת מחדל</string>
+    <string name="date_order_system">ברירת המחדל של הטלפון</string>
+    <string name="date_order_dmy">יום / חודש / שנה</string>
+    <string name="date_order_mdy">חודש / יום / שנה</string>
+    <string name="font_app">גופני האפליקציה</string>
+    <string name="font_app_subtitle">Fraunces ו-Manrope</string>
+    <string name="font_system">גופן הטלפון</string>
+    <string name="font_system_subtitle">שימוש בגופן המערכת</string>
+    <string name="calendar_view_daily">תצוגה יומית</string>
+    <string name="calendar_view_weekly">תצוגה שבועית</string>
+    <string name="calendar_view_monthly">תצוגה חודשית</string>
+    <string name="calendar_view_monthly_daily">תצוגה חודשית ויומית</string>
+    <string name="calendar_view_yearly">תצוגה שנתית</string>
+    <string name="calendar_view_event_list">רשימת אירועים פשוטה</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">בוקר טוב</string>
+    <string name="home_greeting_afternoon">צהריים טובים</string>
+    <string name="home_greeting_evening">ערב טוב</string>
+    <string name="home_greeting_hello">שלום</string>
+    <string name="home_stats_open">%1$d פתוחות</string>
+    <string name="home_stats_late">%1$d באיחור</string>
+    <string name="home_chip_overdue">%1$d באיחור</string>
+    <string name="home_chip_due_today">%1$d להיום</string>
+    <string name="home_chip_events">%1$d אירועים</string>
+    <string name="home_chip_notes">%1$d פתקים</string>
+    <string name="home_section_needs_attention">דורש תשומת לב</string>
+    <string name="home_section_today">היום</string>
+    <string name="home_section_this_week">השבוע</string>
+    <string name="home_section_coming_up">בקרוב</string>
+    <string name="home_section_notes">פתקים</string>
+    <string name="home_action_calendar">יומן</string>
+    <string name="home_empty_clear_day">יום פנוי.</string>
+    <string name="home_empty_nothing_this_week">אין עוד דבר השבוע.</string>
+    <string name="home_empty_no_notes">עדיין אין פתקים.</string>
+    <string name="home_meta_event">אירוע</string>
+    <string name="home_meta_task">משימה</string>
+    <string name="home_trailing_due">יעד</string>
+
+    <!-- Calendar -->
+    <string name="calendar_title">יומן</string>
+    <string name="calendar_new_event">אירוע חדש</string>
+    <string name="calendar_edit_event">עריכת אירוע</string>
+    <string name="calendar_cd_view">תצוגת יומן</string>
+    <string name="calendar_syncing">מסנכרן את היומן…</string>
+    <string name="calendar_section_this_week">השבוע</string>
+    <string name="calendar_section_all_events">כל האירועים</string>
+    <string name="calendar_empty_week">אין אירועים השבוע.</string>
+    <string name="calendar_empty_list">אין אירועים. אפשר לסנכרן או ללחוץ על + כדי להוסיף.</string>
+    <string name="calendar_empty_day">אין אירועים ביום הזה. אפשר לסנכרן או ללחוץ על + כדי להוסיף.</string>
+    <string name="calendar_month_hint">לחיצה על יום מציגה את האירועים שלו.</string>
+    <string name="calendar_cd_prev_week">השבוע הקודם</string>
+    <string name="calendar_cd_next_week">השבוע הבא</string>
+    <string name="calendar_cd_prev_day">היום הקודם</string>
+    <string name="calendar_cd_next_day">היום הבא</string>
+    <string name="calendar_cd_prev_month">החודש הקודם</string>
+    <string name="calendar_cd_next_month">החודש הבא</string>
+    <string name="calendar_cd_prev_year">השנה הקודמת</string>
+    <string name="calendar_cd_next_year">השנה הבאה</string>
+    <string name="calendar_cd_add_event">הוספת אירוע</string>
+    <string name="calendar_open_task">פתיחת המשימה</string>
+    <string name="calendar_linked_task">משימה: %1$s</string>
+    <string name="calendar_view_picker_title">תצוגת יומן</string>
+    <string name="calendar_untitled_event">אירוע</string>
+    <string name="calendar_error_no_calendar">אין יומן זמין. צריך קודם להגדיר סנכרון.</string>
+    <string name="calendar_error_pick_calendar">יש לבחור יומן</string>
+    <string name="calendar_error_end_after_start">הסיום חייב להיות אחרי ההתחלה</string>
+    <string name="event_editor_title">כותרת</string>
+    <string name="event_editor_description">תיאור</string>
+    <string name="event_editor_calendar">יומן</string>
+    <string name="event_editor_when">מתי</string>
+    <string name="event_editor_starts">התחלה</string>
+    <string name="event_editor_ends">סיום</string>
+    <string name="event_editor_repeat">חזרה</string>
+    <string name="event_editor_repeat_never">אף פעם</string>
+    <string name="event_editor_repeat_weekly">כל שבוע</string>
+    <string name="event_editor_repeat_biweekly">כל שבועיים</string>
+    <string name="event_editor_repeat_n_weeks">כל N שבועות</string>
+    <string name="event_editor_repeat_monthly">כל חודש</string>
+    <string name="event_editor_repeat_yearly">כל שנה</string>
+    <string name="event_editor_repeat_custom">מותאם אישית</string>
+    <string name="event_editor_repeat_every_weeks">חזרה כל (שבועות)</string>
+    <string name="event_editor_clear_custom_rule">ניקוי הכלל המותאם</string>
+    <string name="event_editor_ends_never">אף פעם</string>
+    <string name="event_editor_ends_after_n">אחרי N פעמים</string>
+    <string name="event_editor_occurrences">מספר מופעים</string>
+    <string name="event_editor_location">מיקום</string>
+    <string name="event_editor_location_label">מיקום או קישור לפגישה</string>
+    <string name="event_editor_location_placeholder">כתובת, Meet,‏ Zoom…</string>
+    <string name="event_editor_delete">מחיקת האירוע</string>
+    <string name="event_delete_title">למחוק את האירוע?</string>
+    <string name="event_delete_body">האירוע יימחק לצמיתות מהאפליקציה ומהשרת.</string>
+
+    <!-- Tasks -->
+    <string name="tasks_title">משימות</string>
+    <string name="tasks_new">משימה חדשה</string>
+    <string name="tasks_empty_title">עדיין אין משימות</string>
+    <string name="tasks_empty_body">אפשר ליצור משימה כדי להתחיל.</string>
+    <string name="tasks_syncing">מסנכרן משימות ויומנים…</string>
+    <string name="tasks_cd_hide_completed">הסתרת משימות שהושלמו</string>
+    <string name="tasks_cd_show_completed">הצגת משימות שהושלמו</string>
+    <string name="tasks_cd_delete">מחיקת משימה</string>
+    <string name="tasks_cd_expand_category">פתיחת הקטגוריה</string>
+    <string name="tasks_cd_collapse_category">כיווץ הקטגוריה</string>
+    <string name="tasks_cd_linked_calendar">פריט יומן מקושר</string>
+    <string name="tasks_cd_add_in_category">הוספת משימה בקטגוריה</string>
+    <string name="tasks_cd_add_subtask">הוספת תת־משימה</string>
+    <string name="tasks_cd_drag">גרירה לשינוי סדר או קינון</string>
+    <string name="tasks_meta_category">קטגוריה</string>
+    <string name="tasks_meta_done">הושלמה</string>
+    <string name="tasks_meta_done_at">הושלמה · %1$s</string>
+    <string name="tasks_meta_started">התחילה</string>
+    <string name="tasks_meta_due">יעד %1$s</string>
+    <string name="tasks_meta_linked_event">אירוע מקושר</string>
+    <string name="tasks_meta_count_hidden">%1$d מוסתרות</string>
+    <string name="tasks_meta_count_tasks">%1$d משימות</string>
+    <string name="tasks_meta_count_sub">%1$d תת־משימות</string>
+    <string name="tasks_delete_title_task">למחוק את המשימה?</string>
+    <string name="tasks_delete_title_category">למחוק את הקטגוריה?</string>
+    <string name="tasks_delete_body_category">הקטגוריה וכל המשימות שבתוכה יימחקו לצמיתות מהאפליקציה ומהשרת.</string>
+    <string name="tasks_delete_body_task">״%1$s״ יימחק לצמיתות מהאפליקציה ומהשרת.</string>
+
+    <!-- Notes -->
+    <string name="notes_title">פתקים</string>
+    <string name="notes_new">פתק חדש</string>
+    <string name="notes_edit">עריכת פתק</string>
+    <string name="notes_empty_title">עדיין אין פתקים</string>
+    <string name="notes_empty_body">אפשר לסנכרן או להוסיף פתק כדי להתחיל.</string>
+    <string name="notes_syncing">מסנכרן פתקים…</string>
+    <string name="notes_cd_delete">מחיקת פתק</string>
+    <string name="notes_field_title">כותרת</string>
+    <string name="notes_field_details">פרטים</string>
+    <string name="notes_field_collection">אוסף פתקים</string>
+    <string name="notes_delete_title">למחוק את הפתק?</string>
+    <string name="notes_delete_body">״%1$s״ יימחק לצמיתות מהאפליקציה ומהשרת.</string>
+    <string name="notes_error_not_found">הפתק לא נמצא</string>
+
+    <!-- Editor -->
+    <string name="editor_new_task">משימה חדשה</string>
+    <string name="editor_new_category">קטגוריה חדשה</string>
+    <string name="editor_edit_task">עריכת משימה</string>
+    <string name="editor_edit_category">עריכת קטגוריה</string>
+    <string name="editor_type">סוג</string>
+    <string name="editor_type_task">משימה</string>
+    <string name="editor_type_category">קטגוריה</string>
+    <string name="editor_type_hint_category">קטגוריות מקבצות משימות. פריטים שבתוכה נשארים משימות בתוך הקטגוריה.</string>
+    <string name="editor_type_hint_task">אפשר לעבור לקטגוריה כדי להשתמש בזה כתיקייה למשימות אחרות.</string>
+    <string name="editor_field_title">כותרת</string>
+    <string name="editor_field_category_name">שם הקטגוריה</string>
+    <string name="editor_field_details">פרטים</string>
+    <string name="editor_field_task_list">רשימת משימות</string>
+    <string name="editor_priority">עדיפות: %1$d</string>
+    <string name="editor_due">יעד</string>
+    <string name="editor_due_datetime">תאריך ושעת יעד</string>
+    <string name="editor_clear_due">ניקוי היעד</string>
+    <string name="editor_no_due">ללא תאריך יעד</string>
+    <string name="editor_set_due">קביעת תאריך יעד</string>
+    <string name="editor_calendar_link">קישור ליומן</string>
+    <string name="editor_linked_event_fallback">אירוע יומן מקושר</string>
+    <string name="editor_unlink">ביטול קישור</string>
+    <string name="editor_link_existing">קישור לקיים</string>
+    <string name="editor_create_event">יצירת אירוע</string>
+    <string name="editor_save_task">שמירת משימה</string>
+    <string name="editor_save_category">שמירת קטגוריה</string>
+    <string name="editor_link_picker_title">קישור לאירוע ביומן</string>
+    <string name="editor_link_picker_empty">עדיין לא סונכרנו אירועי יומן. צריך להפעיל יומן שתומך באירועים ואז לסנכרן.</string>
+    <string name="editor_create_event_title">יצירת אירוע ביומן</string>
+    <string name="editor_create_event_body">יוצר אירוע ביומן באותה רשימה של המשימה, כדי שיופיע באפליקציות היומן שלך.</string>
+    <string name="editor_create_event_body_named">יוצר אירוע ביומן באותה רשימה של המשימה (%1$s), כדי שיופיע באפליקציות היומן שלך.</string>
+    <string name="editor_event_title">כותרת</string>
+    <string name="editor_event_starts">התחלה</string>
+    <string name="editor_event_ends">סיום</string>
+    <string name="editor_event_location">מיקום</string>
+    <string name="editor_create_and_link">יצירה וקישור</string>
+    <string name="editor_update_event_title">עדכון אירוע ביומן</string>
+    <string name="editor_error_not_found">המשימה לא נמצאה</string>
+    <string name="editor_error_end_after_start">סיום האירוע חייב להיות אחרי ההתחלה</string>
+
+    <!-- Task detail -->
+    <string name="task_detail_title">משימה</string>
+    <string name="task_detail_category">קטגוריה</string>
+    <string name="task_detail_not_found">המשימה לא נמצאה</string>
+    <string name="task_detail_status_done">הושלמה</string>
+    <string name="task_detail_status_started">התחילה</string>
+    <string name="task_detail_status_needs_action">ממתינה לטיפול</string>
+    <string name="task_detail_label_task_list">רשימת משימות</string>
+    <string name="task_detail_label_tags">תגיות</string>
+    <string name="task_detail_label_priority">עדיפות</string>
+    <string name="task_detail_subtasks">תת־משימות (%1$d)</string>
+    <string name="task_detail_tasks_in_category">משימות (%1$d)</string>
+    <string name="task_detail_label_due">יעד</string>
+    <string name="task_detail_calendar">יומן</string>
+    <string name="task_detail_calendar_missing">פרטי היומן חסרים במכשיר. אפשר לפתוח עריכה כדי לקשר מחדש או ליצור את האירוע שוב.</string>
+    <string name="task_detail_label_started">התחילה</string>
+    <string name="task_detail_label_ended">הסתיימה</string>
+    <string name="task_detail_start">התחלת המשימה</string>
+    <string name="task_detail_restart">התחלה מחדש</string>
+    <string name="task_detail_end">סיום המשימה</string>
+    <string name="task_detail_convert_to_task">המרה למשימה</string>
+    <string name="task_detail_convert_to_category">המרה לקטגוריה</string>
+    <string name="task_detail_delete_task">מחיקת המשימה</string>
+    <string name="task_detail_delete_category">מחיקת הקטגוריה</string>
+    <string name="task_detail_delete_title_task">למחוק את המשימה?</string>
+    <string name="task_detail_delete_title_category">למחוק את הקטגוריה?</string>
+    <string name="task_detail_delete_body_task">המשימה תימחק לצמיתות מהאפליקציה ומהשרת.</string>
+    <string name="task_detail_delete_body_category">הקטגוריה וכל המשימות שבתוכה יימחקו לצמיתות מהאפליקציה ומהשרת.</string>
+    <string name="task_detail_meta_linked_event">אירוע מקושר</string>
+    <string name="task_detail_error_end_after_start">סיום האירוע חייב להיות אחרי ההתחלה</string>
+
+    <!-- Setup -->
+    <string name="setup_subtitle">התחברות ל-Radicale דרך CalDAV. עובד לצד DAVx⁵ על אותו שרת.</string>
+    <string name="setup_collections_hint">יש להפעיל רשימות עם משימות (VTODO). יומנים שתומכים באירועים משמשים לקישורים אופציונליים.</string>
+    <string name="setup_continue">המשך למשימות</string>
+
+    <!-- Event link actions -->
+    <string name="link_open_maps">פתיחה במפות</string>
+    <string name="link_join_meet">הצטרפות ל-Meet</string>
+    <string name="link_open_hangouts">פתיחה ב-Hangouts</string>
+    <string name="link_join_zoom">הצטרפות ל-Zoom</string>
+    <string name="link_join_teams">הצטרפות ל-Teams</string>
+    <string name="link_join_webex">הצטרפות ל-Webex</string>
+    <string name="link_open_url">פתיחת הקישור</string>
+
+    <!-- Widget chrome -->
+    <string name="widget_title_tasks">משימות</string>
+    <string name="widget_title_notes">פתקים</string>
+    <string name="widget_subtitle_today">היום</string>
+    <string name="widget_subtitle_open">%1$d פתוחות</string>
+    <string name="widget_subtitle_recent">%1$d אחרונים</string>
+    <string name="widget_empty_tasks">אין משימות פתוחות.</string>
+    <string name="widget_empty_notes">עדיין אין פתקים.</string>
+    <string name="widget_empty_events">אין אירועים.</string>
+    <string name="widget_empty_events_week">אין אירועים השבוע.</string>
+    <string name="widget_empty_events_month">אין אירועים החודש.</string>
+    <string name="widget_subtitle_this_week">השבוע</string>
+    <string name="widget_subtitle_this_month">החודש</string>
+    <string name="widget_fallback_event">אירוע</string>
+    <string name="widget_fallback_task">משימה</string>
+    <string name="widget_fallback_note">פתק</string>
+    <string name="widget_overdue_prefix">באיחור · %1$s</string>
+</resources>

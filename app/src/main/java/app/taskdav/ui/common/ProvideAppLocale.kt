@@ -5,12 +5,16 @@ import android.content.ContextWrapper
 import android.content.res.AssetManager
 import android.content.res.Configuration
 import android.content.res.Resources
+import android.text.TextUtils
+import android.view.View
 import androidx.activity.compose.LocalActivityResultRegistryOwner
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import app.taskdav.data.LanguagePreference
 import java.util.Locale
@@ -32,13 +36,24 @@ fun ProvideAppLocale(
     }
     val lifecycleOwner = LocalLifecycleOwner.current
 
-    val localized = remember(language, base) {
-        LocalizedContextWrapper(base, localeFor(language))
+    val locale = remember(language) { localeFor(language) }
+    val localized = remember(locale, base) {
+        LocalizedContextWrapper(base, locale)
     }
+    // Compose takes its layout direction from the Activity's view, which only
+    // changes on recreate; follow the chosen language right away instead
+    // (right-to-left for Hebrew, Arabic, …).
+    val layoutDirection =
+        if (TextUtils.getLayoutDirectionFromLocale(locale) == View.LAYOUT_DIRECTION_RTL) {
+            LayoutDirection.Rtl
+        } else {
+            LayoutDirection.Ltr
+        }
 
     CompositionLocalProvider(
         LocalContext provides localized,
         LocalConfiguration provides localized.resources.configuration,
+        LocalLayoutDirection provides layoutDirection,
         LocalActivityResultRegistryOwner provides activityResultRegistryOwner,
         LocalLifecycleOwner provides lifecycleOwner,
         content = content,

@@ -29,8 +29,10 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
 import kotlin.math.abs
@@ -39,7 +41,8 @@ import kotlin.math.roundToInt
 private val ActionSlotWidth = 64.dp
 
 /**
- * Swipe the foreground content left to reveal [actions] on the trailing edge.
+ * Swipe the foreground content toward the leading edge (left, or right in
+ * right-to-left languages) to reveal [actions] on the trailing edge.
  * Prefer [SwipeRevealAction] for edge-to-edge full-height action cells.
  *
  * [content] receives [toggleReveal] so a tap can open/close the action rail
@@ -57,6 +60,8 @@ fun SwipeRevealRow(
     val offsetX = remember { Animatable(0f) }
     var actionsWidth by remember { mutableFloatStateOf(0f) }
     val maxReveal = -actionsWidth
+    // offset {} is mirrored in right-to-left layouts, but drag deltas are not.
+    val dragSign = if (LocalLayoutDirection.current == LayoutDirection.Rtl) -1f else 1f
 
     fun close() {
         scope.launch { offsetX.animateTo(0f, tween(180)) }
@@ -96,7 +101,7 @@ fun SwipeRevealRow(
                 .fillMaxWidth()
                 .offset { IntOffset(offsetX.value.roundToInt(), 0) }
                 .background(contentColor)
-                .pointerInput(actionsWidth) {
+                .pointerInput(actionsWidth, dragSign) {
                     if (actionsWidth <= 0f) return@pointerInput
                     detectHorizontalDragGestures(
                         onDragEnd = {
@@ -116,7 +121,7 @@ fun SwipeRevealRow(
                             change.consume()
                             scope.launch {
                                 offsetX.snapTo(
-                                    (offsetX.value + dragAmount).coerceIn(maxReveal, 0f),
+                                    (offsetX.value + dragAmount * dragSign).coerceIn(maxReveal, 0f),
                                 )
                             }
                         },
