@@ -250,6 +250,7 @@ fun LanguageChipRow(
         LanguagePreference.ENGLISH to R.string.language_english,
         LanguagePreference.SPANISH to R.string.language_spanish,
         LanguagePreference.ITALIAN to R.string.language_italian,
+        LanguagePreference.HEBREW to R.string.language_hebrew,
     )
     Column(
         modifier = Modifier.fillMaxWidth(),

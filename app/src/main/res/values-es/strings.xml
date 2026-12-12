@@ -55,6 +55,7 @@
     <string name="language_english">English</string>
     <string name="language_spanish">Español</string>
     <string name="language_italian">Italiano</string>
+    <string name="language_hebrew">עברית</string>
 
     <!-- Onboarding -->
     <string name="onboarding_welcome_title">Bienvenido a TaskDav</string>
